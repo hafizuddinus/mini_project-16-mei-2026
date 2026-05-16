@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Saya</title>
+    <!-- Pastikan path CSS benar jika menggunakan express.static -->
+    <link rel="stylesheet" href="/style.css"> 
+</head>
+<body>
+    <header style="text-align: center; padding: 20px;">
+        <!-- Tag Foto Profil -->
+        <img src="/foto-profil.jpg" alt="Foto Hafizuddin" style="width:150px; height:150px; border-radius:50%; object-fit:cover;">
+        <h1>Halo, Saya Hafizuddin Umar Siregar</h1>
+        <p>Hardware Engineer & Electronics Researcher</p>
+    </header>
+    <main>
+        <section class="about">
+            <h2>Tentang Saya</h2>
+            <p>Saya adalah seorang <b>Electronics Researcher</b> dengan fokus pada pengembangan hardware, IoT, dan sistem embedded.</p>
+            
+            <h3>Data Diri:</h3>
+            <ul>
+                <li><b>Nama:</b> Hafizuddin Umar Siregar</li>
+                <li><b>Kelas:</b> 3A - Teknik Elektronika Industri]</li>
+                <li><b>Alamat:</b> Padang, West Sumatra</li>
+            </ul>
+        </section>
+        
+        <section class="projects">
+            <h2>Proyek</h2>
+            <div class="project-card">
+                <h3>Advanced Power Distribution Board</h3>
+                <p>Sebuah papan PCB yang saya desain menggunakan KiCad, berfungsi untuk mengelola power source 5-24VDC. Dilengkapi dengan fitur reverse protection, monitoring I2C, buck-boost converter, dan LDO.</p>
+            </div>
+            <div class="project-card">
+                <h3>Rainergy: Hybrid Piezoelektrik PV</h3>
+                <p>Sebuah inovasi renewable energy yang menggabungkan solar panel dan piezoelektrik, terintegrasi dengan monitoring real-time LoRa-WiFi.</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p style="text-align: center; margin-top: 20px;">&copy; 2026 Dibuat dengan Express.js</p>
+    </footer>
+</body>
+</html>

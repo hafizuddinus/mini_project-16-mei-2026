@@ -1,0 +1,26 @@
+{
+  "name": "mini_project-16-mei-2026",
+  "version": "1.0.0",
+  "description": "ini project kecil yang dibesar-besarkan, seperti bantuan pemerintah:)",
+  "main": "index.js",
+  "scripts": {
+    "test": "[Enter]"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hafizuddinus/mini_project-16-mei-2026.git"
+  },
+  "keywords": [
+    "mini",
+    "project"
+  ],
+  "author": "hafizu d. deen",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hafizuddinus/mini_project-16-mei-2026/issues"
+  },
+  "homepage": "https://github.com/hafizuddinus/mini_project-16-mei-2026#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
